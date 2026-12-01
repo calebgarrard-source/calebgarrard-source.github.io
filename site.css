@@ -162,6 +162,7 @@
   .org-head .label { color: var(--muted); }
   .org-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 20px 48px; margin-top: 18px; }
   .org-intro p { margin: 0 0 10px; max-width: 64ch; }
+  .org-intro .news { margin-top: 18px; }
   .org > .media { margin-top: 26px; }
   .roles { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; align-content: start; }
   .roles li {
@@ -222,6 +223,7 @@
   .foot .eyebrow { display: block; margin-bottom: 12px; }
   .foot .small { font-size: 0.82rem; color: var(--muted); margin: 14px 0 0; }
   .credits { margin-top: 36px !important; }
+  @media (min-width: 801px) { .contact-row.split .email { flex-basis: 100%; } }  /* main page's two-column footer: email on its own line, the four buttons together */
 
   /* Image viewer */
   #viewer {
