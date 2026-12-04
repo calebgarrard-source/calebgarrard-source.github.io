@@ -99,6 +99,10 @@
   .bar nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 18px; }
   .bar nav a { color: var(--muted); text-decoration: none; padding-block: 4px; }
   .bar nav a:hover { color: var(--accent); }
+  /* Coach's Notes: the one link in the bar that leaves the page, so it takes the outside-link style (accent, ↗). */
+  .bar nav .nl { color: var(--accent); }
+  .bar nav .nl:hover { text-decoration: underline; }
+  @media (max-width: 1023px) { body:has(.bar .nl) [id] { scroll-margin-top: 92px; } }  /* below ~1000px it takes a second line in the bar */
 
   /* Hero */
   .hero { padding-block: clamp(36px, 7vw, 92px) 0; }
@@ -293,7 +297,9 @@
     .bar .wrap { padding-block: 2px; }
     .bar nav { flex: 1; display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 8px 12px; padding-block: 2px; }
     .bar nav a { padding-block: 6px; }
+    .bar nav .nl { grid-column: 1 / -1; justify-self: start; }  /* its own row under the six sections; the tap area stays the label's width */
     [id] { scroll-margin-top: 88px; }
+    body:has(.bar .nl) [id] { scroll-margin-top: 125px; }  /* the bar's third row */
     .btn { padding: 10px 12px; }
     .media { row-gap: 18px; }
   }
@@ -312,6 +318,7 @@
       <a href="#sundays">Church</a>
       <a href="#build-days">Products</a>
       <a href="#contact">Contact</a>
+      <a class="nl" href="https://coachsnotes.beehiiv.com/subscribe" target="_blank" rel="noopener">Coach's Notes · free newsletter <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
