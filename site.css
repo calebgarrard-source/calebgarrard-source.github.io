@@ -78,7 +78,7 @@
   /* Coach's Notes: the one link in the bar that leaves the page, so it takes the outside-link style (accent, ↗). */
   .bar nav .nl { color: var(--accent); }
   .bar nav .nl:hover { text-decoration: underline; }
-  @media (max-width: 1023px) { body:has(.bar .nl) [id] { scroll-margin-top: 92px; } }  /* below ~1000px it takes a second line in the bar */
+  @media (max-width: 1079px) { body:has(.bar .nl) [id] { scroll-margin-top: 92px; } }  /* below ~1055px it takes a second line in the bar (since the Work with me link) */
 
   /* Hero */
   .hero { padding-block: clamp(36px, 7vw, 92px) 0; }
@@ -217,6 +217,11 @@
   .also h3 { font-family: var(--display); font-stretch: 112%; font-weight: 740; font-size: 1.3rem; line-height: 1.1; margin: 0; }
   .also .label { display: block; margin-top: 8px; color: var(--muted); }
   .also p { margin: 10px 0 0; max-width: 62ch; }
+
+  /* Work with me (brand partnerships) */
+  .hire { margin-top: clamp(26px, 3.5vw, 40px); align-items: start; }
+  .hire .stats { margin-top: 0; }
+  .hire-cta { margin: 18px 0 0; }
 
   /* Footer */
   .foot { margin-top: clamp(72px, 10vw, 136px); padding-block: 0 clamp(40px, 6vw, 72px); }

@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rate card · Caleb Garrard</title>
+<meta name="description" content="Rates and media kit for brand work with Caleb Garrard, pickleball coach and creator: coach's tip videos, explainers with diagrams, teaching carousels and tool videos.">
+<meta property="og:title" content="Rate card · Caleb Garrard">
+<meta property="og:description" content="Pickleball coaching content for brands. Coach's tips from $500, and a monthly retainer of 4 tips for $1,600.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://calebgarrard.com/rates/">
+<meta property="og:image" content="https://calebgarrard.com/assets/rates-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://calebgarrard.com/rates/">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1319" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Martian+Mono:wght@400;500&display=swap">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="../site.css">
+<style>
+  /* Rate card. Prices take the display face the site uses for its stats; rows are hairline spec rules like .roles. */
+  .lead-in { margin: 18px 0 0; max-width: 64ch; }
+  .rates { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--rule); }
+  .rates li {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 28px; align-items: center;
+    padding: 16px 0; border-bottom: 1px solid var(--rule);
+  }
+  .rates h3 {
+    font-family: var(--display); font-stretch: 112%; font-weight: 740; font-size: clamp(1.15rem, 1.9vw, 1.45rem);
+    line-height: 1.15; letter-spacing: -0.005em; margin: 0;
+  }
+  .rates p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; max-width: 62ch; }
+  .price {
+    font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 3.2vw, 2.5rem);
+    line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+
+  /* The featured offer: the one card on the page, ruled in the accent. */
+  .offer {
+    margin-top: 26px; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent);
+    padding: clamp(18px, 2.6vw, 28px); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 32px; align-items: end;
+  }
+  .offer .label { grid-column: 1 / -1; color: var(--accent); }
+  .offer h3 {
+    font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: clamp(1.6rem, 4vw, 3rem);
+    line-height: 0.95; letter-spacing: -0.01em; text-transform: uppercase; margin: 0;
+  }
+  .offer .price { color: var(--accent); font-size: clamp(2rem, 5vw, 3.8rem); }
+  .offer .per { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+  .offer p { grid-column: 1 / -1; margin: 4px 0 0; color: var(--muted); max-width: 64ch; }
+  .bundles { margin-top: 16px; max-width: 520px; }
+
+  .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px 48px; margin-top: 26px; }
+  .sub { display: block; margin: 0 0 12px; color: var(--muted); }
+  .addons { margin-top: 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); column-gap: 48px; }
+  .org > .links { margin-top: 18px; }
+  .status { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-family: var(--display); font-weight: 720; font-size: 1.2rem; }
+  .status .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); flex: none; }
+  .book p { margin: 0 0 16px; max-width: 58ch; }
+  .back { margin: clamp(40px, 6vw, 72px) 0 0; }
+
+  @media (max-width: 600px) {
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .rates li { grid-template-columns: minmax(0, 1fr); }
+    .offer { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="skip" href="#top">Skip to the rates</a>
+  <div class="wrap">
+    <a class="mark" href="../">Caleb Garrard</a>
+    <nav class="label" aria-label="Sections">
+      <a href="../">Portfolio</a>
+      <a href="#reach">Reach</a>
+      <a href="#rates">Rates</a>
+      <a href="#samples">Samples</a>
+      <a href="#book">Booking</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap" aria-labelledby="name">
+    <span class="label eyebrow">Brand partnerships · December 2026</span>
+    <h1 id="name">Rate card</h1>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="lede">Coaching content that teaches the game, made for your brand.</p>
+        <p>I'm a pickleball coach and creator. I'm the general manager and head coach of the Texas Ranchers in Major League Pickleball, I captained Team Europe East at the 2026 MLP Nations Cup, and I write Coach's Notes, a free newsletter of pro breakdowns. For brands, I make coach's tips, explainers with animated diagrams and teaching carousels that players can take straight to the court.</p>
+        <div class="contact-row">
+          <span class="email" id="hero-email">caleb.garrard@gmail.com</span>
+          <button class="btn" type="button" id="copy-hero" data-copy="caleb.garrard@gmail.com" data-target="hero-email">Copy email</button>
+          <a class="btn" href="https://www.instagram.com/caleb_garrard/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://www.youtube.com/@calebgarrard" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <dl class="proof">
+        <div><dt>490K+</dt><dd>views across Instagram, X, YouTube and TikTok in the last 30 days</dd></div>
+        <div><dt>84%</dt><dd>of my Instagram views come from people who don't follow me yet</dd></div>
+        <div><dt>81K</dt><dd>views on my top reel, with 999 comments</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <article class="org" id="reach" aria-labelledby="reach-h">
+      <div class="org-head">
+        <h2 id="reach-h">Reach</h2>
+        <span class="label">Last 30 days, to December 14, 2026</span>
+      </div>
+      <dl class="stats">
+        <div><dt>377,177</dt><dd>Instagram views</dd></div>
+        <div><dt>51,573</dt><dd>X impressions</dd></div>
+        <div><dt>36,635</dt><dd>YouTube views</dd></div>
+        <div><dt>27,086</dt><dd>TikTok views</dd></div>
+      </dl>
+      <div class="pair">
+        <div>
+          <span class="label sub">Instagram</span>
+          <ul class="roles spec">
+            <li><b>Followers</b><span>4,551, up 70.9% in 30 days</span></li>
+            <li><b>Viewers</b><span>104,925</span></li>
+          </ul>
+        </div>
+        <div>
+          <span class="label sub">Audience</span>
+          <ul class="roles spec">
+            <li><b>Men</b><span>66%</span></li>
+            <li><b>Aged 25 to 44</b><span>67%</span></li>
+            <li><b>In the US</b><span>61%</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="org" id="rates" aria-labelledby="rates-h">
+      <div class="org-head">
+        <h2 id="rates-h">Rates</h2>
+        <span class="label">Per piece · USD</span>
+      </div>
+      <p class="lead-in">Every piece is made for your brand's own channels. Each one includes two rounds of revisions, 12 months of organic use on your channels and 30 days of exclusivity against named direct competitors.</p>
+      <ul class="rates">
+        <li><div><h3>Coach's tip video</h3><p>30 to 45 seconds on camera, with on-screen notes.</p></div><span class="price">$500</span></li>
+        <li><div><h3>Explainer with diagrams</h3><p>45 to 60 seconds built around an animated diagram of the shot or pattern.</p></div><span class="price">$850</span></li>
+        <li><div><h3>Teaching carousel</h3><p>8 to 10 designed slides.</p></div><span class="price">$600</span></li>
+        <li><div><h3>Tool or workflow video</h3><p>60 to 90 seconds, screen and camera: your tool or workflow, shown in a coaching context.</p></div><span class="price">$1,500</span></li>
+      </ul>
+      <div class="offer">
+        <span class="label">Featured offer · Monthly retainer</span>
+        <h3>4 coach's tips</h3>
+        <div><span class="price">$1,600</span> <span class="per">a month</span></div>
+        <p>That's $400 a tip instead of $500, on the same terms as every piece.</p>
+      </div>
+      <ul class="roles spec bundles">
+        <li><b>Bundle 3 pieces</b><span>10% off</span></li>
+        <li><b>Bundle 5 pieces</b><span>15% off</span></li>
+      </ul>
+    </article>
+
+    <article class="org" id="add-ons" aria-labelledby="add-ons-h">
+      <div class="org-head">
+        <h2 id="add-ons-h">Add-ons</h2>
+        <span class="label">Percentages are of the piece's price</span>
+      </div>
+      <ul class="roles addons">
+        <li><b>Post it on my channels too</b><span>$250</span></li>
+        <li><b>Paid ads from your account</b><span>+30% for 30 days · +75% for 90 days</span></li>
+        <li><b>Partnership ads from my account</b><span>+40% per 30 days, I approve the copy</span></li>
+        <li><b>Longer exclusivity</b><span>+25% per extra 30 days</span></li>
+        <li><b>Raw footage</b><span>+30%</span></li>
+        <li><b>Extra hook or variation</b><span>$75</span></li>
+        <li><b>Extra round of revisions</b><span>$100</span></li>
+        <li><b>Rush, delivered in under 7 days</b><span>+30%</span></li>
+      </ul>
+    </article>
+
+    <article class="org" id="samples" aria-labelledby="samples-h">
+      <div class="org-head">
+        <h2 id="samples-h">Samples</h2>
+        <span class="label">From my own channels</span>
+      </div>
+      <div class="media"><figure class="m" style="--ar:1.7778;flex:177.8 1 calc(1.7778 * var(--row-h));max-width:calc(1.7778 * var(--row-max))"><video src="../assets/bd-4shots-open.mp4" data-poster="../assets/bd-4shots-open-poster.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="Long form: the cold open of The 4 Shots That Control Pro Pickleball"></video><figcaption><span class="fmt">16:9 YouTube</span>Long form: the cold open of The 4 Shots That Control Pro Pickleball</figcaption></figure><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="../assets/rates-tip.mp4" data-poster="../assets/rates-tip-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Coach&#x27;s tip: Ben Johns&#x27;s shovel drop"></video><figcaption><span class="fmt">9:16 tip</span>Coach&#x27;s tip: Ben Johns&#x27;s shovel drop</figcaption></figure><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="../assets/bd-tyra-video.mp4" data-poster="../assets/bd-tyra-video-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Explainer with diagrams: Tyra Black&#x27;s new weapon"></video><figcaption><span class="fmt">9:16 explainer</span>Explainer with diagrams: Tyra Black&#x27;s new weapon</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="Teaching carousel: Ben Johns&#x27;s immediate adjustment" aria-label="View larger: Teaching carousel: Ben Johns&#x27;s immediate adjustment"><img src="../assets/bd-ben-cover.jpg" width="1080" height="1350" alt="Teaching carousel: Ben Johns&#x27;s immediate adjustment" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5 carousel</span>Teaching carousel: Ben Johns&#x27;s immediate adjustment</figcaption></figure></div>
+      <div class="links label">
+        <a href="https://youtu.be/cydy_k8yXyw" target="_blank" rel="noopener">Long form on YouTube <span aria-hidden="true">↗</span></a>
+        <a href="https://www.youtube.com/watch?v=C2yQ-9lKn3o" target="_blank" rel="noopener">The shovel drop tip <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/p/DfVl4ybHEaK/" target="_blank" rel="noopener">Tyra Black explainer <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/p/DgEAwhXAQZL/" target="_blank" rel="noopener">Daytona carousel <span aria-hidden="true">↗</span></a>
+        <a href="../#breakdowns">Every breakdown <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="source">I'm also a contributor to The Kitchen Pickleball, with a written column and Instagram collabs. Readers spent over a minute on my Alshon and Bright column, against 40 to 50 seconds for most Kitchen articles.</p>
+    </article>
+
+    <article class="org" id="book" aria-labelledby="book-h">
+      <div class="org-head">
+        <h2 id="book-h">Booking</h2>
+        <span class="label">Terms and availability</span>
+      </div>
+      <div class="pair">
+        <div class="book">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Open for brand work</p>
+          <p>Email me what you're promoting, what you want the piece to do, where it will run and when you need it. I'll reply with the pieces, the price and the dates in writing.</p>
+          <div class="contact-row">
+            <span class="email" id="book-email">caleb.garrard@gmail.com</span>
+            <button class="btn" type="button" id="copy-book" data-copy="caleb.garrard@gmail.com" data-target="book-email">Copy email</button>
+          </div>
+        </div>
+        <ul class="roles spec">
+          <li><b>Deposit</b><span>50% up front on a first project</span></li>
+          <li><b>Balance</b><span>Net 30 from delivery</span></li>
+          <li><b>Cancellation</b><span>50% once filming has started</span></li>
+          <li><b>Revisions</b><span>2 rounds included</span></li>
+          <li><b>Organic use</b><span>12 months on your channels</span></li>
+          <li><b>Paid ad use</b><span>Priced per 30 days</span></li>
+          <li><b>Exclusivity</b><span>30 days, named direct competitors</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <p class="back"><a class="btn" href="../"><span aria-hidden="true">←</span> Back to the full portfolio</a></p>
+  </section>
+</main>
+
+<footer class="foot wrap" id="contact">
+  <div class="foot-grid">
+    <div>
+      <span class="label eyebrow">Contact</span>
+      <h2>Get in touch</h2>
+    </div>
+    <div>
+      <div class="contact-row">
+        <span class="email" id="foot-email">caleb.garrard@gmail.com</span>
+        <button class="btn" type="button" id="copy-foot" data-copy="caleb.garrard@gmail.com" data-target="foot-email">Copy email</button>
+        <a class="btn" href="https://www.linkedin.com/in/caleb-garrard-7bb913140" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="https://x.com/Caleb_Garrard" target="_blank" rel="noopener">X <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="https://coachsnotes.beehiiv.com/subscribe" target="_blank" rel="noopener">Coach's Notes <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="small">Evans, Georgia. More work in the <a href="../">full portfolio</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-labelledby="viewer-cap">
+  <div class="viewer-bar">
+    <p class="viewer-cap" id="viewer-cap"></p>
+    <span class="viewer-count" id="viewer-count"></span>
+    <button type="button" class="vbtn" id="viewer-close">Close</button>
+  </div>
+  <div class="viewer-stage"><img id="viewer-img" alt=""></div>
+  <div class="viewer-nav">
+    <button type="button" class="vbtn" id="viewer-prev"><span aria-hidden="true">←</span> Previous</button>
+    <button type="button" class="vbtn" id="viewer-next">Next <span aria-hidden="true">→</span></button>
+  </div>
+</dialog>
+
+<script>
+  // Copy buttons: clipboard when allowed, otherwise select the address so it can be copied by hand.
+  document.querySelectorAll("[data-copy]").forEach((btn) => {
+    btn.setAttribute("aria-live", "polite");
+    btn.addEventListener("click", () => {
+      const done = (label) => {
+        btn.textContent = label;
+        setTimeout(() => { btn.textContent = "Copy email"; }, 2000);
+      };
+      const selectIt = () => {
+        const el = document.getElementById(btn.dataset.target);
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        done("Selected");
+      };
+      try {
+        navigator.clipboard.writeText(btn.dataset.copy).then(() => done("Copied"), selectIt);
+      } catch (e) {
+        selectIt();
+      }
+    });
+  });
+
+  // Video covers load as each video comes within about a screen of view, instead of all at page load.
+  (() => {
+    const vids = document.querySelectorAll("video[data-poster]");
+    const show = (v) => { v.poster = v.dataset.poster; v.removeAttribute("data-poster"); };
+    if (!("IntersectionObserver" in window)) { vids.forEach(show); return; }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+    }, { rootMargin: "1200px 0px" });
+    vids.forEach((v) => io.observe(v));
+  })();
+
+  // Only one video plays at a time.
+  document.addEventListener("play", (e) => {
+    document.querySelectorAll("video").forEach((v) => { if (v !== e.target) v.pause(); });
+  }, true);
+
+  // Image viewer: opens the full-size image, steps through the pieces in the same gallery.
+  (() => {
+    const dlg = document.getElementById("viewer");
+    if (!dlg || typeof dlg.showModal !== "function") return;
+    const img = document.getElementById("viewer-img");
+    const cap = document.getElementById("viewer-cap");
+    const count = document.getElementById("viewer-count");
+    const prev = document.getElementById("viewer-prev");
+    const next = document.getElementById("viewer-next");
+    let group = [];
+    let i = 0;
+    const show = () => {
+      const thumb = group[i].querySelector("img");
+      img.src = thumb.currentSrc || thumb.src;
+      img.alt = thumb.alt;
+      cap.textContent = group[i].dataset.cap;
+      count.textContent = group.length > 1 ? `${i + 1} / ${group.length}` : "";
+      prev.hidden = next.hidden = group.length < 2;
+    };
+    const step = (d) => { i = (i + d + group.length) % group.length; show(); };
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest(".zoom");
+      if (!b) return;
+      group = [...b.closest(".media").querySelectorAll(".zoom")];
+      i = group.indexOf(b);
+      show();
+      dlg.showModal();
+    });
+    prev.addEventListener("click", () => step(-1));
+    next.addEventListener("click", () => step(1));
+    document.getElementById("viewer-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") step(-1);
+      if (e.key === "ArrowRight") step(1);
+    });
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", () => img.removeAttribute("src"));
+  })();
+</script>
+</body>
+</html>

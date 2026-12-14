@@ -102,7 +102,7 @@
   /* Coach's Notes: the one link in the bar that leaves the page, so it takes the outside-link style (accent, ↗). */
   .bar nav .nl { color: var(--accent); }
   .bar nav .nl:hover { text-decoration: underline; }
-  @media (max-width: 1023px) { body:has(.bar .nl) [id] { scroll-margin-top: 92px; } }  /* below ~1000px it takes a second line in the bar */
+  @media (max-width: 1079px) { body:has(.bar .nl) [id] { scroll-margin-top: 92px; } }  /* below ~1055px it takes a second line in the bar (since the Work with me link) */
 
   /* Hero */
   .hero { padding-block: clamp(36px, 7vw, 92px) 0; }
@@ -242,6 +242,11 @@
   .also .label { display: block; margin-top: 8px; color: var(--muted); }
   .also p { margin: 10px 0 0; max-width: 62ch; }
 
+  /* Work with me (brand partnerships) */
+  .hire { margin-top: clamp(26px, 3.5vw, 40px); align-items: start; }
+  .hire .stats { margin-top: 0; }
+  .hire-cta { margin: 18px 0 0; }
+
   /* Footer */
   .foot { margin-top: clamp(72px, 10vw, 136px); padding-block: 0 clamp(40px, 6vw, 72px); }
   .foot-grid {
@@ -317,7 +322,7 @@
       <a href="#upa">UPA</a>
       <a href="#sundays">Church</a>
       <a href="#build-days">Products</a>
-      <a href="#contact">Contact</a>
+      <a href="#work-with-me">Work with me</a>
       <a class="nl" href="https://coachsnotes.beehiiv.com/subscribe" target="_blank" rel="noopener">Coach's Notes · free newsletter <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
@@ -335,6 +340,7 @@
           <span class="email" id="hero-email">caleb.garrard@gmail.com</span>
           <button class="btn" type="button" id="copy-hero" data-copy="caleb.garrard@gmail.com" data-target="hero-email">Copy email</button>
           <a class="btn" href="https://www.linkedin.com/in/caleb-garrard-7bb913140" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="rates/">Rate card for brands <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <dl class="proof">
@@ -437,14 +443,84 @@
       <div class="org-intro">
         <ul class="roles">
           <li><b>Analyst, designer, editor and voice</b><span>Nov 2026–Present</span></li>
-          <li><b>Contributor, The Kitchen Pickleball</b><span>Nov 2026–Present</span></li>
+          <li><b><a href="https://thekitchenpickle.com/blogs/news/ppa-tour-daytona-beach-open-breakdown-ben-johns-anna-leigh-waters-christian-alshon-anna-bright/" target="_blank" rel="noopener">Contributor, The Kitchen Pickleball</a></b><span>Nov 2026–Present</span></li>
         </ul>
         <div>
-          <p>Tactical breakdowns of pro matches on my own accounts. Each one is my read of the match, my design and my voice: the pattern, the broadcast clips, animated court diagrams and a voiceover, published as an Instagram carousel and as one voiced video for Reels, TikTok, Shorts and X.</p>
+          <p>Tactical breakdowns of pro matches on my own accounts, plus videos to camera and long-form YouTube. Each breakdown is my read of the match, my design and my voice: the pattern, the broadcast clips, animated court diagrams and a voiceover, published as an Instagram carousel and as one voiced video for Reels, TikTok, Shorts and X.</p>
           <div class="links label"><a href="https://www.instagram.com/caleb_garrard/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@calebgarrard" target="_blank" rel="noopener">TikTok <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@calebgarrard" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a><a href="https://x.com/Caleb_Garrard" target="_blank" rel="noopener">X <span aria-hidden="true">↗</span></a></div>
           <p class="news"><b>Coach's Notes</b>, my newsletter: pro pickleball breakdowns every other Tuesday, launched November 2026.</p>
           <div class="links label"><a href="https://coachsnotes.beehiiv.com/subscribe" target="_blank" rel="noopener">Subscribe to Coach's Notes <span aria-hidden="true">↗</span></a></div>
         </div>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div><h4>The 4 Shots That Control Pro Pickleball</h4><span class="label when">Dec 12, 2026 · Long-form YouTube video</span></div>
+          <div>
+            <p>A lot of times you can see who won a pro pickleball match just by looking at which team got to the kitchen more often. This video covers the four drops that get a team there, point after point: the forehand roll, the backhand roll, the backhand slice and the forehand shovel. For each one: who hits it, their film, the technique, why they hit it and the position it gets them in. Plus the drive-drop combo, why you see different drops in men's and mixed doubles, and the one drop most players should add first. Twelve minutes in ten chapters; below is the cold open, up to the title.</p>
+            <p class="credit">Film: PickleballTV. Ben Johns slow motion: Pickleball Studio.</p>
+            <div class="links label"><a href="https://www.youtube.com/watch?v=cydy_k8yXyw" target="_blank" rel="noopener">Full video on YouTube <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+        <div class="media big"><figure class="m" style="--ar:1.7778;flex:177.8 1 calc(1.7778 * var(--row-h));max-width:calc(1.7778 * var(--row-max))"><video src="assets/bd-4shots-open.mp4" data-poster="assets/bd-4shots-open-poster.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="The cold open, up to the title"></video><figcaption><span class="fmt">16:9</span>The cold open, up to the title</figcaption></figure></div>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div><h4>The Most Popular Shot in Pro Mixed</h4><span class="label when">Dec 12–14, 2026 · Voiced video and carousel</span></div>
+          <div>
+            <p>The inside-out forehand roll drop to the opposing man's backhand. Hayden Patriquin, Christian Alshon and Eric Oncins all hit it: it keeps the man out of the middle, gives you margin if you leave it up, and opens the court for your forehand. A 69-second voiced video, then a carousel that asks you to pick the target before you swipe: Christian Alshon hits his third shot to Andrei Daescu's backhand, and two shots later he's taking a forehand at Parris Todd.</p>
+            <p class="credit">Footage: PPA Tour broadcasts.</p>
+            <div class="links label"><a href="https://www.youtube.com/watch?v=GxrX6Er-UVs" target="_blank" rel="noopener">Voiced video <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@calebgarrard/video/7719187937077906701" target="_blank" rel="noopener">Carousel on TikTok <span aria-hidden="true">↗</span></a><a href="https://x.com/Caleb_Garrard/status/2132503881489715525" target="_blank" rel="noopener">Carousel on X <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+        <div class="media"><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-mixedroll-video.mp4" data-poster="assets/bd-mixedroll-video-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="The voiced video"></video><figcaption><span class="fmt">9:16</span>The voiced video</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="Carousel: pick A or B" aria-label="View larger: Carousel: pick A or B"><img src="assets/bd-roll-pick.jpg" width="1080" height="1350" alt="Carousel: pick A or B" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5</span>Carousel: pick A or B</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="Carousel: Alshon&#x27;s roll finds Daescu&#x27;s backhand" aria-label="View larger: Carousel: Alshon&#x27;s roll finds Daescu&#x27;s backhand"><img src="assets/bd-roll-answer.jpg" width="1080" height="1350" alt="Carousel: Alshon&#x27;s roll finds Daescu&#x27;s backhand" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5</span>Carousel: Alshon&#x27;s roll finds Daescu&#x27;s backhand</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="Carousel: two shots later, Alshon takes the forehand" aria-label="View larger: Carousel: two shots later, Alshon takes the forehand"><img src="assets/bd-roll-forehand.jpg" width="1080" height="1350" alt="Carousel: two shots later, Alshon takes the forehand" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5</span>Carousel: two shots later, Alshon takes the forehand</figcaption></figure></div>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div><h4>How to Hit a Forehand Shovel Drop</h4><span class="label when">Dec 9–10, 2026 · Video to camera and two carousels</span></div>
+          <div>
+            <p>The goal of the forehand shovel drop isn't to hit a winning drop shot. It's to get to the kitchen. Ben Johns, Fed Staksrud and Andrei Daescu hit it a lot of times as a 5th shot off their drives. A 60-second video to camera with five points on the technique: a locked wrist, knees bent to get below the ball, contact in line with your dominant leg, the paddle face just slightly open, and moving your shoulder to cup the ball. Two Instagram carousels went with it, one diagramming the pattern and one built from the video.</p>
+            <p class="credit">Footage: PPA Tour broadcast. Ben Johns slow motion: Pickleball Studio.</p>
+            <div class="links label"><a href="https://www.instagram.com/reel/DgvO8j5h0bv/" target="_blank" rel="noopener">Instagram reel <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=C2yQ-9lKn3o" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/p/Dgv_vSvET5Q/" target="_blank" rel="noopener">Carousel <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/p/DgxUHoCkZkW/" target="_blank" rel="noopener">Second carousel <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+        <div class="media"><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-shovel-talking.mp4" data-poster="assets/bd-shovel-talking-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="The video, to camera"></video><figcaption><span class="fmt">9:16</span>The video, to camera</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="Carousel cover" aria-label="View larger: Carousel cover"><img src="assets/bd-shovel-cover.jpg" width="1080" height="1350" alt="Carousel cover" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5</span>Carousel cover</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><video src="assets/bd-shovel-dink.mp4" data-poster="assets/bd-shovel-dink-poster.jpg" width="864" height="1080" controls playsinline preload="none" aria-label="Think of it like a long dink"></video><figcaption><span class="fmt">4:5 clip</span>Think of it like a long dink</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="The second carousel, built from the video" aria-label="View larger: The second carousel, built from the video"><img src="assets/bd-shovel-quote.jpg" width="1080" height="1350" alt="The second carousel, built from the video" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5</span>The second carousel, built from the video</figcaption></figure></div>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div><h4>Who to Watch: Drives, Drops and Backhand Attacks</h4><span class="label when">Dec 5–10, 2026 · Three voiced short videos</span></div>
+          <div>
+            <p>Short voiced videos that name the pros to watch for each shot. Drives: Anna Leigh Waters and Parris Todd on the backhand, Eric Oncins and Roscoe Bellamy on the forehand. Drops: Anna Bright's forehand roll, Fed Staksrud's forehand shovel, Hayden Patriquin's backhand roll and Ben Johns's backhand slice. Backhand attacks: Ben Johns's roll, Anderson Scarpa's poke, and the flick from Hayden Patriquin, JW Johnson and Nico Acevedo.</p>
+            <div class="links label"><a href="https://www.youtube.com/watch?v=-EH0yNJHsNA" target="_blank" rel="noopener">Drives <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=UvDDIfJtvEM" target="_blank" rel="noopener">Drops <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=l3lgyqMDtlg" target="_blank" rel="noopener">Backhand attacks <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+        <div class="media big"><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-drives-video.mp4" data-poster="assets/bd-drives-video-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Drives: who to watch"></video><figcaption><span class="fmt">9:16</span>Drives: who to watch</figcaption></figure><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-drops-video.mp4" data-poster="assets/bd-drops-video-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Drops: the perfect technique"></video><figcaption><span class="fmt">9:16</span>Drops: the perfect technique</figcaption></figure><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-attacks-video.mp4" data-poster="assets/bd-attacks-video-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Three backhand attacks and who hits them"></video><figcaption><span class="fmt">9:16</span>Three backhand attacks and who hits them</figcaption></figure></div>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div><h4>Are Sofia and Catherine the Biggest Threat to Anna and Anna in 2027?</h4><span class="label when">Dec 2, 2026 · Women's doubles quarterfinal, World Championships</span></div>
+          <div>
+            <p>Anna Leigh Waters and Anna Bright's World Championships title in November was their 18th straight tournament title together. Sofia Sewing and Catherine Parenteau, one of the newest partnerships on tour, pushed them to 11-9 in the second game of that final. I went back to their quarterfinal against Tyra Black and Jorja Johnson to look at what makes them dangerous and where they could struggle: Sewing's heavy, compact counters, Parenteau's aggressive right-side dinking, and the grindy kitchen rallies that go to their backhands. Written as a column for The Kitchen Pickleball, with a reel on Instagram.</p>
+            <p class="credit">Footage: PPA Tour broadcast.</p>
+            <div class="links label"><a href="https://thekitchenpickle.com/blogs/news/sofia-sewing-catherine-parenteau-ppa-tour-womens-doubles-analysis-2027/" target="_blank" rel="noopener">Column on The Kitchen <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/reel/DgdB725hfGH/" target="_blank" rel="noopener">Instagram reel <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+        <div class="media"><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-threat-video.mp4" data-poster="assets/bd-threat-video-poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="The reel"></video><figcaption><span class="fmt">9:16</span>The reel</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><button class="zoom" type="button" data-cap="Cover" aria-label="View larger: Cover"><img src="assets/bd-threat-cover.jpg" width="1080" height="1350" alt="Cover" loading="lazy" decoding="async"></button><figcaption><span class="fmt">4:5</span>Cover</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><video src="assets/bd-threat-attack.mp4" data-poster="assets/bd-threat-attack-poster.jpg" width="864" height="1080" controls playsinline preload="none" aria-label="Sewing&#x27;s counter to an attack through the middle"></video><figcaption><span class="fmt">4:5 clip</span>Sewing&#x27;s counter to an attack through the middle</figcaption></figure><figure class="m" style="--ar:0.8000;flex:80.0 1 calc(0.8000 * var(--row-h));max-width:calc(0.8000 * var(--row-max))"><video src="assets/bd-threat-dink.mp4" data-poster="assets/bd-threat-dink-poster.jpg" width="864" height="1080" controls playsinline preload="none" aria-label="Parenteau dinks to set up attacks out of the air"></video><figcaption><span class="fmt">4:5 clip</span>Parenteau dinks to set up attacks out of the air</figcaption></figure></div>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div><h4>My 2026 Pickleball Awards</h4><span class="label when">Dec 1, 2026 · Video to camera</span></div>
+          <div>
+            <p>Player of the year, most improved, three breakouts, the shot of the year and the moment of the year, in two minutes to camera. Player of the year was the easy call: Anna Leigh Waters, 206-3 with 37 titles. Most improved went to Kate Fahey, and the breakouts to Nico Acevedo, Sofia Sewing and Elliott Schupp. Shot of the year came down to two shots from the same city, and the moment of the year was the MLP Finals in New York City.</p>
+            <div class="links label"><a href="https://www.youtube.com/watch?v=2LrMkq6e2Ms" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@calebgarrard/video/7714456778527886606" target="_blank" rel="noopener">TikTok <span aria-hidden="true">↗</span></a><a href="https://x.com/Caleb_Garrard/status/2127882451825357096" target="_blank" rel="noopener">X <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+        <div class="media big"><figure class="m" style="--ar:0.5625;flex:56.2 1 calc(0.5625 * var(--row-h));max-width:calc(0.5625 * var(--row-max))"><video src="assets/bd-awards-video.mp4" data-poster="assets/bd-awards-video-poster.jpg" width="540" height="960" controls playsinline preload="none" aria-label="The video, to camera"></video><figcaption><span class="fmt">9:16</span>The video, to camera</figcaption></figure></div>
       </div>
 
       <div class="project">
@@ -794,6 +870,30 @@
       </div>
       <div class="media huge"><figure class="m" style="--ar:1.4375;flex:143.8 1 calc(1.4375 * var(--row-h));max-width:calc(1.4375 * var(--row-max))"><button class="zoom" type="button" data-cap="Home, Big Board and a prospect profile, with sample data" aria-label="View larger: Home, Big Board and a prospect profile, with sample data"><img src="assets/thirdshot-screens.jpg" width="1150" height="800" alt="Home, Big Board and a prospect profile, with sample data" loading="lazy" decoding="async"></button><figcaption><span class="fmt">App</span>Home, Big Board and a prospect profile, with sample data</figcaption></figure></div>
     </article>
+  </section>
+
+  <!-- ===================== WORK WITH ME ===================== -->
+  <section class="world wrap" id="work-with-me" aria-labelledby="work-with-me-h">
+    <div class="world-head">
+      <div><span class="label">Brand partnerships</span><h2 id="work-with-me-h">Work with me</h2></div>
+      <p>I make coaching content for brands: coach's tips, explainers with animated diagrams and teaching carousels that players can take straight to the court. I'm open for brand work now.</p>
+    </div>
+    <div class="org-intro hire">
+      <dl class="stats">
+        <div><dt>490K+</dt><dd>views across Instagram, X, YouTube and TikTok in the last 30 days</dd></div>
+        <div><dt>84%</dt><dd>of my Instagram views come from people who don't follow me yet</dd></div>
+      </dl>
+      <div>
+        <ul class="roles spec">
+          <li><b>Coach's tip video</b><span>$500</span></li>
+          <li><b>Explainer with diagrams</b><span>$850</span></li>
+          <li><b>Teaching carousel</b><span>$600</span></li>
+          <li><b>Tool or workflow video</b><span>$1,500</span></li>
+          <li><b>Monthly retainer: 4 coach's tips</b><span>$1,600 a month</span></li>
+        </ul>
+        <p class="hire-cta"><a class="btn" href="rates/">Full rate card, samples and terms <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
   </section>
 </main>
 
