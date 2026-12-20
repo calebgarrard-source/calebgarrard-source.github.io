@@ -55,6 +55,17 @@
   .offer .per { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
   .offer p { grid-column: 1 / -1; margin: 4px 0 0; color: var(--muted); max-width: 64ch; }
   .bundles { margin-top: 16px; max-width: 520px; }
+  /* Title sponsorships sit under Rates, using the same hairline rows as the brand pieces. */
+  .sponsor { margin-top: 36px; }
+  .sponsor-head {
+    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+    gap: 6px 24px; padding-bottom: 12px; border-bottom: 1px solid var(--rule);
+  }
+  .sponsor-head h3 {
+    font-family: var(--display); font-stretch: 112%; font-weight: 760;
+    font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.02; letter-spacing: -0.01em; margin: 0;
+  }
+  .sponsor-head .label { color: var(--muted); }
 
   .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px 48px; margin-top: 26px; }
   .sub { display: block; margin: 0 0 12px; color: var(--muted); }
@@ -172,6 +183,20 @@
         <li><b>Bundle 3 pieces</b><span>10% off</span></li>
         <li><b>Bundle 5 pieces</b><span>15% off</span></li>
       </ul>
+      <div class="sponsor" id="sponsorships">
+        <div class="sponsor-head">
+          <h3 id="sponsorships-h">Title sponsorships</h3>
+          <span class="label">On my channels · per video</span>
+        </div>
+        <p class="lead-in">These run on my channels. The rates above are for pieces made for your brand's own channels. A title sponsorship names your brand on a long form YouTube breakdown.</p>
+        <ul class="rates">
+          <li><div><h3>Long form YouTube breakdown title sponsor</h3><p>A "presented by" title credit in the open, an on-screen callout, and a pinned link in the description.</p></div><span class="price">$1,500</span></li>
+          <li><div><h3>Long form title sponsor + short form breakouts</h3><p>The title-sponsored YouTube breakdown, plus 3 vertical short form breakouts cut from the video. Posted on my Instagram, YouTube Shorts, X and TikTok, with 12 months of organic use on your channels.</p></div><span class="price">$2,250</span></li>
+        </ul>
+        <ul class="roles spec bundles">
+          <li><b>Series of 3 videos</b><span>10% off</span></li>
+        </ul>
+      </div>
     </article>
 
     <article class="org" id="add-ons" aria-labelledby="add-ons-h">
